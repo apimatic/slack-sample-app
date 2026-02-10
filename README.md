@@ -1,4 +1,4 @@
-# Slack Web API Sample Application
+# Slack Channel activity heatmap and dead channel finder
 
 A real-time Slack workspace analytics app that scans channels, analyzes message activity, identifies top contributors, and delivers rich reports — both as a Block Kit message posted to Slack and as an interactive Chart.js dashboard in your browser.
 
