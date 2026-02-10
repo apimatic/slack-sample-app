@@ -2,7 +2,7 @@
 
 A real-time Slack workspace analytics app that scans channels, analyzes message activity, identifies top contributors, and delivers rich reports — both as a Block Kit message posted to Slack and as an interactive Chart.js dashboard in your browser.
 
-This API integration was generated using APIMatic's Code Generation platform with the [Slack Web API Portal]([https://slack-poc-apimatic.pages.dev/#/http/onboarding-guides/overview]).
+This API integration was generated using APIMatic's Code Generation platform with the [Slack Web API Portal](https://slack-poc-apimatic.pages.dev/#/http/onboarding-guides/overview).
 
 ## Demo
 
