@@ -1,4 +1,4 @@
-# Slack Web API Sample Application
+![slacksampleapp](https://github.com/user-attachments/assets/126d0d8c-bc22-436b-8167-050882d0302c)# Slack Web API Sample Application
 
 A real-time Slack workspace analytics app that scans channels, analyzes message activity, identifies top contributors, and delivers rich reports — both as a Block Kit message posted to Slack and as an interactive Chart.js dashboard in your browser.
 
@@ -6,7 +6,8 @@ This API integration was generated using APIMatic's Code Generation platform wit
 
 ## Demo
 
-[Watch Video Demo](https://drive.google.com/file/d/17rtyeHg2RJEaSSMqBrH6byIu1eG1BL8U/view?usp=sharing)
+![slacksampleapp](https://github.com/user-attachments/assets/103dda91-43f5-42f5-8b24-ee8e6054fcc5)
+
 
 ## Features
 
