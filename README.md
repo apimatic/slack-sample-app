@@ -59,7 +59,7 @@ The report will be posted to a Slack channel of your choice. To find a channel's
 
 ```bash
 # Clone the repository
-git clone [INSERT_REPO_URL]
+git clone [https://github.com/apimatic/slack-sample-app]
 cd Slack-Sample-App
 
 # Install dependencies
@@ -105,7 +105,7 @@ Build me a "Slack Channel Analytics" app using the Slack MCP server you have acc
 
 ### Time Invested
 
-[INSERT_TIME]
+[30 minutes]
 
 ## Project Structure
 
