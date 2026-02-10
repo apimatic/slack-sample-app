@@ -6,7 +6,7 @@ This API integration was generated using APIMatic's Code Generation platform wit
 
 ## Demo
 
-| [Watch Video Demo](https://drive.google.com/file/d/17rtyeHg2RJEaSSMqBrH6byIu1eG1BL8U/view?usp=sharing)
+[Watch Video Demo](https://drive.google.com/file/d/17rtyeHg2RJEaSSMqBrH6byIu1eG1BL8U/view?usp=sharing)
 
 ## Features
 
