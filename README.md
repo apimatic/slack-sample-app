@@ -1,4 +1,4 @@
-![slacksampleapp](https://github.com/user-attachments/assets/126d0d8c-bc22-436b-8167-050882d0302c)# Slack Web API Sample Application
+# Slack Web API Sample Application
 
 A real-time Slack workspace analytics app that scans channels, analyzes message activity, identifies top contributors, and delivers rich reports — both as a Block Kit message posted to Slack and as an interactive Chart.js dashboard in your browser.
 
