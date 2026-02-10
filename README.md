@@ -59,7 +59,7 @@ The report will be posted to a Slack channel of your choice. To find a channel's
 
 ```bash
 # Clone the repository
-git clone [https://github.com/apimatic/slack-sample-app]
+git clone https://github.com/apimatic/slack-sample-app.git
 cd Slack-Sample-App
 
 # Install dependencies
