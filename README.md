@@ -8,6 +8,20 @@ This API integration was generated using APIMatic's Code Generation platform wit
 
 ![slacksampleapp](https://github.com/user-attachments/assets/103dda91-43f5-42f5-8b24-ee8e6054fcc5)
 
+## Generating this app with Context Plugins
+
+This application was generated using Claude Code with the APIMatic Context Plugin.
+
+### Prompt Used
+
+```
+Build me a "Slack Channel Analytics" app using the Slack MCP server you have access to. The app should connect to a Slack workspace using a bot token, scan all channels by paginating through conversations.list and fetching message history for each channel using conversations.history for the last 30 days, then do two things: post a rich Block Kit report directly into a Slack channel AND generate a beautiful browser-based report. The Slack report should include a summary of total channels, dead channels, most active channels with top contributors, and a text-based activity heatmap using emoji squares. The browser report should show the same data but with proper charts using Chart.js — top merchants bar chart, activity heatmap as a color grid, dead channels list, and top contributors. Handle cursor-based pagination properly for both conversations.list and conversations.history so no channels or messages are missed. Respect Slack rate limits — if you get rate limited, wait for the Retry-After duration before retrying. Use conversations.info to get channel metadata like member count and topic. Resolve user IDs to display names using users.list. The Block Kit message should use section, context, and divider blocks — if it exceeds Block Kit limits, post overflow as a thread reply. Use the Slack MCP server for all API details — exact method parameters, response schemas, pagination patterns, Block Kit block structure — don't guess anything. Make it runnable with npm install and npm start with SLACK_BOT_TOKEN and SLACK_CHANNEL_ID.
+```
+
+### Time Invested
+
+[30 minutes]
+
 
 ## Features
 
@@ -93,20 +107,6 @@ In the **scan stage**, the analytics engine calls `conversations.list` to discov
 In the **report stage**, the aggregated data is transformed into Slack Block Kit blocks — including summary metrics, ranked channel and contributor lists with bar visualizations, an emoji-based activity heatmap, and a dead channels section. These blocks are posted to the specified channel via `chat.postMessage`, automatically splitting into multiple messages if the 50-block limit is exceeded.
 
 In the **visualize stage**, the same data is rendered into a self-contained HTML page using Chart.js. This includes interactive bar charts for top channels and contributors, a color-coded heatmap grid with hover tooltips, and a searchable dead channels table. The HTML is returned to the browser, replacing the config form with the live dashboard.
-
-## AI Generation Details
-
-This application was generated using Claude Code with the APIMatic Context Plugin.
-
-### Prompt Used
-
-```
-Build me a "Slack Channel Analytics" app using the Slack MCP server you have access to. The app should connect to a Slack workspace using a bot token, scan all channels by paginating through conversations.list and fetching message history for each channel using conversations.history for the last 30 days, then do two things: post a rich Block Kit report directly into a Slack channel AND generate a beautiful browser-based report. The Slack report should include a summary of total channels, dead channels, most active channels with top contributors, and a text-based activity heatmap using emoji squares. The browser report should show the same data but with proper charts using Chart.js — top merchants bar chart, activity heatmap as a color grid, dead channels list, and top contributors. Handle cursor-based pagination properly for both conversations.list and conversations.history so no channels or messages are missed. Respect Slack rate limits — if you get rate limited, wait for the Retry-After duration before retrying. Use conversations.info to get channel metadata like member count and topic. Resolve user IDs to display names using users.list. The Block Kit message should use section, context, and divider blocks — if it exceeds Block Kit limits, post overflow as a thread reply. Use the Slack MCP server for all API details — exact method parameters, response schemas, pagination patterns, Block Kit block structure — don't guess anything. Make it runnable with npm install and npm start with SLACK_BOT_TOKEN and SLACK_CHANNEL_ID.
-```
-
-### Time Invested
-
-[30 minutes]
 
 ## Project Structure
 
